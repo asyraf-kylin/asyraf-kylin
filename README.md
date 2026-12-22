@@ -2,15 +2,15 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Ghithrif%20Asyraf&fontSize=48&fontAlignY=38&color=0:0f172a,100:7c3aed&fontColor=ffffff&desc=Vibe%20Coding%20%E2%9C%A8&descAlignY=58&descSize=18" alt="Ghithrif Asyraf" />
 </div>
 
-# Halo, saya Ghithrif Asyraf 👋
+# Hi, I'm Ghithrif Asyraf 👋
 
-Mahasiswa Teknik yang suka membangun hal-hal nyata dari ide kecil, mulai dari aplikasi sederhana hingga sistem berbasis embedded dan IoT.
+I'm an engineering student who enjoys turning ideas into practical projects, from small applications to embedded and IoT systems.
 
-- 🔭 Sedang mengeksplorasi software, operating systems, dan embedded projects
-- 🌱 Terus belajar dan bereksperimen lewat project-course
-- ⚡ Prinsip: bikin, coba, rusak, perbaiki, dan pelajari
+- 🔭 Exploring software, operating systems, and embedded projects
+- 🌱 Learning by building and experimenting with course projects
+- ⚡ My approach: build it, try it, break it, fix it, learn from it
 
-## Teknologi yang sering saya gunakan
+## Technologies I use
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -21,28 +21,17 @@ Mahasiswa Teknik yang suka membangun hal-hal nyata dari ide kecil, mulai dari ap
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## Project pilihan
+## Featured projects
 
-| Project | Tentang | Teknologi |
+| Project | About | Technologies |
 | --- | --- | --- |
-| [HexaOS](https://github.com/asyraf-kylin/HexaOS) | Final project mata kuliah Operating System di Institut Teknologi Kalimantan. | `C` |
-| [Exploding Wumpus](https://github.com/asyraf-kylin/exploding-wumpus) | Permainan bomb defusal berbasis IoT dengan ESP8266 untuk Dies Natalis ITK ke-12. | `JavaScript` `ESP8266` |
-| [Student Agenda](https://github.com/asyraf-kylin/student-agenda) | Final project OOP: penerapan konsep OOP dan CRUD. | `Java` |
-| [To-Do List](https://github.com/asyraf-kylin/to-do-list) | Final project mata kuliah Algorithm and Programming. | `Python` |
-| [KernelChaos](https://github.com/asyraf-kylin/kernelchaos) | Eksperimen dan project untuk liburan. | `JavaScript` |
+| [HexaOS](https://github.com/asyraf-kylin/HexaOS) | Final project for the Operating Systems course at Institut Teknologi Kalimantan. | `C` |
+| [Exploding Wumpus](https://github.com/asyraf-kylin/exploding-wumpus) | An ESP8266-based IoT bomb-defusal game made for ITK's 12th anniversary expo. | `JavaScript` `ESP8266` |
+| [Student Agenda](https://github.com/asyraf-kylin/student-agenda) | An OOP course project demonstrating object-oriented concepts and CRUD operations. | `Java` |
+| [To-Do List](https://github.com/asyraf-kylin/to-do-list) | Final project for the Algorithms and Programming course. | `Python` |
+| [KernelChaos](https://github.com/asyraf-kylin/kernelchaos) | A holiday project and coding experiment. | `JavaScript` |
 
-## Statistik GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=asyraf-kylin&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asyraf-kylin&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=asyraf-kylin&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-## Mari terhubung
+## Find me on GitHub
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asyraf-kylin)
 
