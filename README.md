@@ -1,8 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Ghithrif%20Asyraf&fontSize=48&fontAlignY=38&color=0:0f172a,100:7c3aed&fontColor=ffffff&desc=Vibe%20Coding%20%E2%9C%A8&descAlignY=58&descSize=18" alt="Ghithrif Asyraf" />
-</div>
-
-# Hi, I'm Ghithrif Asyraf 👋
+<h1 align="center">Hi, I'm Ghithrif Asyraf 👋</h1>
 
 I'm an engineering student who enjoys turning ideas into practical projects, from small applications to embedded and IoT systems.
 
@@ -30,6 +26,13 @@ I'm an engineering student who enjoys turning ideas into practical projects, fro
 | [Student Agenda](https://github.com/asyraf-kylin/student-agenda) | An OOP course project demonstrating object-oriented concepts and CRUD operations. | `Java` |
 | [To-Do List](https://github.com/asyraf-kylin/to-do-list) | Final project for the Algorithms and Programming course. | `Python` |
 | [KernelChaos](https://github.com/asyraf-kylin/kernelchaos) | A holiday project and coding experiment. | `JavaScript` |
+
+## GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=asyraf-kylin&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asyraf-kylin&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</div>
 
 ## Find me on GitHub
 
