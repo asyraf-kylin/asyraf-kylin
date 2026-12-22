@@ -34,6 +34,7 @@ I'm an engineering student who enjoys turning ideas into practical projects, fro
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asyraf-kylin&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
 
-## Find me on GitHub
+## Connect with me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asyraf-kylin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asyrafghithrif/)
